@@ -463,3 +463,302 @@ body,
 .contact-section .mensaje-exito * {
   color: var(--ugc-ink);
 }
+
+/* ---------- Systems I've Built: more butter, like the UGC navy band ---------- */
+.ssstudio-tag-link {
+  color: var(--ugc-butter);
+  border-color: rgba(244, 223, 142, 0.45);
+  background: rgba(244, 223, 142, 0.08);
+}
+
+.ssstudio-tag-link:hover {
+  color: var(--ugc-navy);
+  background: var(--ugc-butter);
+  border-color: var(--ugc-butter);
+}
+
+.narrative-flow-title svg,
+.narrative-step-node .node-icon,
+.eco-pillar-stage {
+  color: var(--ugc-butter);
+}
+
+.narrative-arrow {
+  color: rgba(244, 223, 142, 0.7);
+}
+
+.narrative-step-node:hover,
+.eco-pillar-card:hover {
+  border-color: rgba(244, 223, 142, 0.55);
+}
+
+.sistema-card::before {
+  background: linear-gradient(90deg, transparent, var(--ugc-butter), transparent);
+}
+
+.sistema-card:hover {
+  border-color: rgba(244, 223, 142, 0.6);
+}
+
+.card-number {
+  font-family: var(--ugc-display);
+  font-weight: 400;
+  color: var(--ugc-butter);
+}
+
+.sistema-card:hover .card-number {
+  color: var(--ugc-butter);
+}
+
+.card-category-badge {
+  color: var(--ugc-butter);
+  background: rgba(244, 223, 142, 0.08);
+  border-color: rgba(244, 223, 142, 0.4);
+}
+
+.card-problem-label,
+.card-diagram-title {
+  color: var(--ugc-butter);
+}
+
+.flow-mini-arrow {
+  color: var(--ugc-butter);
+}
+
+.flow-mini-node:hover {
+  border-color: rgba(244, 223, 142, 0.55);
+}
+
+.btn-view-system,
+.btn-view-system.primary-agency {
+  background: var(--ugc-butter);
+  color: var(--ugc-navy);
+  border: 1px solid var(--ugc-butter);
+  font-weight: 800;
+}
+
+.btn-view-system:hover,
+.btn-view-system.primary-agency:hover {
+  background: #ffffff;
+  color: var(--ugc-navy);
+  border-color: #ffffff;
+}
+
+.modal-block-title,
+.modal-list-item .item-check {
+  color: var(--ugc-butter);
+}
+
+.modal-quote-box {
+  border-left-color: var(--ugc-butter);
+  background: rgba(244, 223, 142, 0.1);
+}
+
+/* ---------- Book a call: light band with white cards, like the UGC about section ---------- */
+.audit-section {
+  background:
+    radial-gradient(40% 50% at 8% 20%, rgba(244, 223, 142, 0.45) 0%, rgba(244, 223, 142, 0) 70%),
+    var(--ugc-grain),
+    var(--ugc-ice);
+  color: var(--ugc-ink);
+  border-top: 0;
+}
+
+.audit-back-btn {
+  color: var(--ugc-ink);
+  border-color: rgba(34, 57, 90, 0.25);
+  border-radius: 999px;
+}
+
+.audit-back-btn:hover {
+  color: var(--ugc-ink);
+  border-color: var(--ugc-ink);
+  background: #ffffff !important;
+}
+
+.audit-header {
+  border-bottom-color: rgba(34, 57, 90, 0.14);
+}
+
+.audit-eyebrow,
+.audit-header h2 {
+  color: var(--ugc-ink);
+}
+
+.audit-badge-duration {
+  background: #ffffff;
+  border-color: var(--ugc-line);
+  color: var(--ugc-ink);
+  border-radius: 999px;
+}
+
+.audit-glass-card {
+  background: #ffffff !important;
+  border: 1px solid var(--ugc-line) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 18px 34px rgba(15, 36, 67, 0.08) !important;
+  color: var(--ugc-ink);
+}
+
+.step-title,
+.month-year {
+  color: var(--ugc-ink);
+}
+
+.step-title svg {
+  color: var(--ugc-ink-soft);
+}
+
+.timezone-inline-label span {
+  color: var(--ugc-ink) !important;
+}
+
+.timezone-inline-label select {
+  background: #ffffff !important;
+  border: 1px solid var(--ugc-line) !important;
+  color: var(--ugc-ink) !important;
+  border-radius: 12px;
+}
+
+.btn-month-nav {
+  background: var(--ugc-butter) !important;
+  border: 1px solid rgba(34, 57, 90, 0.15) !important;
+}
+
+.btn-month-nav svg {
+  color: var(--ugc-navy) !important;
+}
+
+.btn-month-nav:hover {
+  background: var(--ugc-ink) !important;
+}
+
+.btn-month-nav:hover svg {
+  color: var(--ugc-butter) !important;
+}
+
+.calendar-weekdays,
+.slot-shift-title {
+  color: var(--ugc-ink-soft);
+}
+
+.day-cell,
+.time-slot-btn {
+  background: #ffffff !important;
+  border: 1px solid var(--ugc-line) !important;
+  color: var(--ugc-ink) !important;
+  border-radius: 10px;
+}
+
+.day-cell.empty,
+.day-cell.disabled {
+  background: transparent !important;
+  border-color: transparent !important;
+}
+
+.day-cell.today {
+  border-color: var(--ugc-ink) !important;
+}
+
+.day-cell:hover:not(.disabled):not(.empty),
+.time-slot-btn:hover:not(.booked) {
+  border-color: var(--ugc-ink) !important;
+  color: var(--ugc-ink) !important;
+  background: rgba(244, 223, 142, 0.3) !important;
+}
+
+.day-cell.selected,
+.time-slot-btn.selected {
+  background: var(--ugc-butter) !important;
+  border-color: var(--ugc-ink) !important;
+  color: var(--ugc-navy) !important;
+}
+
+.time-slot-btn.booked {
+  background: transparent !important;
+}
+
+.selected-date-banner {
+  background: var(--ugc-ice) !important;
+  border-color: var(--ugc-line);
+  color: var(--ugc-ink);
+  border-radius: 12px;
+}
+
+.audit-form label > span,
+.audit-form label > span svg {
+  color: var(--ugc-ink);
+}
+
+.audit-form input,
+.audit-form textarea {
+  background: #ffffff !important;
+  border: 1px solid var(--ugc-line) !important;
+  color: var(--ugc-ink);
+  border-radius: 12px;
+}
+
+.audit-form input::placeholder,
+.audit-form textarea::placeholder {
+  color: var(--ugc-ink-soft);
+  opacity: 0.7;
+}
+
+.audit-form input:focus,
+.audit-form textarea:focus {
+  border-color: var(--ugc-ink) !important;
+}
+
+.audit-summary-box,
+.booking-summary-box {
+  background: rgba(244, 223, 142, 0.28) !important;
+  border: 1px solid rgba(34, 57, 90, 0.12);
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  color: var(--ugc-ink);
+}
+
+.audit-summary-box h4,
+.booking-summary-box h4 {
+  font-family: var(--ugc-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  font-size: 1.35rem;
+  color: var(--ugc-ink);
+  margin-bottom: 0.5rem;
+}
+
+.audit-summary-box .summary-item,
+.audit-summary-box .summary-item svg {
+  color: var(--ugc-ink);
+}
+
+.btn-submit-audit {
+  background: var(--ugc-ink) !important;
+  color: #ffffff !important;
+  border-radius: 999px;
+  box-shadow: 0 10px 26px rgba(34, 57, 90, 0.28);
+}
+
+.btn-submit-audit:hover:not(:disabled) {
+  background: var(--ugc-ink) !important;
+  color: var(--ugc-butter) !important;
+}
+
+.audit-success-box,
+.audit-success-box h3,
+.audit-success-box p,
+.audit-success-box .success-icon {
+  color: var(--ugc-ink);
+}
+
+/* Section titles on the navy band in butter */
+.sistemas-title,
+.projects-showcase-header h2,
+.titulo-tecnologias,
+.experience-editorial-header h2,
+.titulo-bienvenida {
+  color: var(--ugc-butter);
+  -webkit-text-fill-color: var(--ugc-butter);
+}

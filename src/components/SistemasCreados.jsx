@@ -409,8 +409,8 @@ export const SistemasCreados = () => {
                   <div
                     style={{
                       padding: "8px 14px",
-                      background: "rgba(207, 224, 245, 0.1)",
-                      borderLeft: "3px solid #cfe0f5",
+                      background: "rgba(244, 223, 142, 0.12)",
+                      borderLeft: "3px solid #f4df8e",
                       borderRadius: "0 6px 6px 0",
                       fontSize: "0.85rem",
                       fontWeight: 700,
