@@ -5,10 +5,10 @@
 .contact-section {
   position: relative;
   padding: 100px 2rem;
-  background: #08070A;
+  background: #0f2443;
   color: #FFFFFF;
   font-family: "Manrope", system-ui, sans-serif;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-top: 1px solid rgba(169, 196, 227, 0.216);
 }
 
 .contact-bg-grid {
@@ -37,7 +37,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  color: #FF5733;
+  color: #f4df8e;
   font-size: 0.85rem;
   font-weight: 900;
   letter-spacing: 0.12em;
@@ -57,7 +57,7 @@
 
 .contact-info-card p {
   font-size: 1.05rem;
-  color: #A1A1AA;
+  color: #a9c4e3;
   line-height: 1.7;
   max-width: 520px;
   margin-bottom: 2.5rem;
@@ -65,7 +65,7 @@
 
 .contact-mini-note {
   background: transparent !important;
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(169, 196, 227, 0.27);
   padding: 1.5rem;
   border-radius: 4px;
   display: flex;
@@ -74,12 +74,12 @@
 }
 
 .contact-mini-note svg {
-  color: #FF5733;
+  color: #f4df8e;
   font-size: 1.8rem;
 }
 
 .contact-mini-note span {
-  color: #D4D4D8;
+  color: #cfe0f5;
   font-size: 0.95rem;
   font-weight: 700;
 }
@@ -97,7 +97,7 @@
   font-weight: 900;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #FF5733;
+  color: #f4df8e;
   margin-bottom: 0.5rem;
 }
 
@@ -105,7 +105,7 @@
 .contacto-formulario textarea {
   width: 100%;
   background: transparent !important;
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(169, 196, 227, 0.27);
   border-radius: 4px;
   padding: 1rem 1.2rem;
   color: #FFFFFF;
@@ -121,15 +121,15 @@
 
 .contacto-formulario input:focus,
 .contacto-formulario textarea:focus {
-  border-color: #FF5733;
+  border-color: #f4df8e;
 }
 
 .btn-futurista {
   padding: 1rem 2rem;
-  background: #FF5733;
+  background: #f4df8e;
   border: none;
   border-radius: 4px;
-  color: #FFFFFF;
+  color: #0f2443;
   font-size: 0.95rem;
   font-weight: 900;
   letter-spacing: 0.08em;
@@ -143,8 +143,8 @@
 }
 
 .btn-futurista:hover:not(:disabled) {
-  background: #FFC300;
-  color: #070707;
+  background: #a9c4e3;
+  color: #0b1c36;
   transform: translateY(-2px);
 }
 

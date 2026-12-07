@@ -6,7 +6,7 @@ body,
   width: 100%;
   min-height: 100%;
   overflow-x: hidden;
-  background: #000;
+  background: #0f2443;
 }
 
 .hero-section {
@@ -15,7 +15,7 @@ body,
   min-height: 100vh;
   min-height: 100svh;
   overflow: hidden;
-  background: #000;
+  background: #a9c4e3;
 }
 
 .waves,

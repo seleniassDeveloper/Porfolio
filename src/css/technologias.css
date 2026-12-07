@@ -4,10 +4,10 @@
 
 .tecnologias-container {
   width: 100%;
-  background: #08070A;
+  background: #0f2443;
   color: #FFFFFF;
   font-family: "Manrope", system-ui, sans-serif;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-top: 1px solid rgba(169, 196, 227, 0.216);
 }
 
 .impact-deck-section {
@@ -22,7 +22,7 @@
 }
 
 .tech-header {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(169, 196, 227, 0.216);
   padding-bottom: 1.2rem;
   margin-bottom: 3.5rem;
 }
@@ -47,7 +47,7 @@
 .carta-tecnologia {
   position: relative;
   background: transparent !important;
-  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  border: 1px solid rgba(169, 196, 227, 0.27) !important;
   border-radius: 4px !important;
   padding: 1.8rem !important;
   transition: all 0.2s ease !important;
@@ -74,7 +74,7 @@
 
 .descripcion-tecnologia {
   font-size: 0.85rem;
-  color: #A1A1AA !important;
+  color: #a9c4e3 !important;
   line-height: 1.5;
   margin: 0;
 }

@@ -393,7 +393,7 @@ export const SistemasCreados = () => {
 
                 <div className="card-main-info">
                   <h3 className="card-system-name">{sys.name}</h3>
-                  <p style={{ color: "#E4E4E7", fontWeight: 600, fontSize: "0.98rem" }}>
+                  <p style={{ color: "#e6eef8", fontWeight: 600, fontSize: "0.98rem" }}>
                     {sys.tagline}
                   </p>
 
@@ -409,8 +409,8 @@ export const SistemasCreados = () => {
                   <div
                     style={{
                       padding: "8px 14px",
-                      background: "rgba(196, 167, 240, 0.1)",
-                      borderLeft: "3px solid #C4A7F0",
+                      background: "rgba(207, 224, 245, 0.1)",
+                      borderLeft: "3px solid #cfe0f5",
                       borderRadius: "0 6px 6px 0",
                       fontSize: "0.85rem",
                       fontWeight: 700,
@@ -511,7 +511,7 @@ export const SistemasCreados = () => {
                     </div>
 
                     <h3 className="modal-title">{currentSys.name}</h3>
-                    <p style={{ fontSize: "1.1rem", color: "#F5A9C7", fontWeight: 600 }}>
+                    <p style={{ fontSize: "1.1rem", color: "#a9c4e3", fontWeight: 600 }}>
                       {currentSys.tagline}
                     </p>
                   </div>
@@ -575,7 +575,7 @@ export const SistemasCreados = () => {
                     )}
 
                     {/* RESULT */}
-                    <div className="modal-block" style={{ borderLeft: "4px solid #F5A9C7" }}>
+                    <div className="modal-block" style={{ borderLeft: "4px solid #a9c4e3" }}>
                       <div className="modal-block-title">
                         <FiActivity /> {isEn ? "Result & Business Impact" : "Resultado e Impacto de Negocio"}
                       </div>
