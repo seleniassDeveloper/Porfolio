@@ -181,7 +181,7 @@ export const ProyectosReales = () => {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="project-card-btn"
-                      style={{ color: '#FF5733', textDecoration: 'none' }}
+                      style={{ color: '#f4df8e', textDecoration: 'none' }}
                       onClick={(e) => e.stopPropagation()}
                     >
                       {t("visitarSitio", "Sitio en vivo")} ↗

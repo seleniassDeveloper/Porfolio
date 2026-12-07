@@ -1,0 +1,465 @@
+/* =========================================================
+   UGC THEME — same visual language as ugc.iamselenia.com
+   ---------------------------------------------------------
+   Palette and fonts copied from the live UGC CSS. The hero and the
+   top bar use the light periwinkle look of the UGC hero; every other
+   section keeps the original dark layout, recolored as the UGC navy
+   "blueprint" band. Imported last in main.jsx so it wins over the
+   component stylesheets without !important wars.
+========================================================= */
+
+:root {
+  /* UGC tokens */
+  --ugc-ice: #eef2f7;
+  --ugc-blue: #a9c4e3;
+  --ugc-blue-deep: #93b3da;
+  --ugc-ink: #22395a;
+  --ugc-ink-soft: #46628a;
+  --ugc-butter: #f4df8e;
+  --ugc-navy: #0f2443;
+  --ugc-navy-deep: #0b1c36;
+  --ugc-navy-raise: #15305a;
+  --ugc-line: #c9d7ea;
+  --ugc-mist: #cfe0f5;
+  --ugc-frost: #e6eef8;
+
+  --ugc-display: "Anton", Impact, "Arial Narrow", sans-serif;
+  --ugc-script: "Mrs Saint Delafield", "Brush Script MT", cursive;
+  --ugc-sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ugc-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --ugc-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.13 0 0 0 0 0.22 0 0 0 0 0.35 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  --ugc-blueprint:
+    linear-gradient(rgba(169, 196, 227, 0.13) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(90deg, rgba(169, 196, 227, 0.13) 1px, transparent 1px) 0 0 / 28px 28px;
+  --ugc-headline-shadow: 0 2px 0 var(--ugc-ink), 0 4px 0 var(--ugc-ink), 0 10px 24px rgba(34, 57, 90, 0.25);
+
+  /* legacy names used across the app, remapped to the UGC palette */
+  --app-bg: var(--ugc-navy);
+  --app-surface: var(--ugc-navy-raise);
+  --app-border: rgba(169, 196, 227, 0.25);
+  --app-text: #ffffff;
+  --app-muted: var(--ugc-blue);
+  --color-amber: var(--ugc-blue);
+  --color-coral: var(--ugc-butter);
+  --color-crimson: var(--ugc-blue-deep);
+  --color-burgundy: var(--ugc-ink-soft);
+  --color-plum: var(--ugc-ink);
+
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  background: var(--ugc-navy);
+  color: var(--ugc-frost);
+  font-family: var(--ugc-sans);
+}
+
+:focus-visible {
+  outline: 3px solid var(--ugc-butter);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--ugc-butter);
+  color: var(--ugc-navy);
+}
+
+/* ---------- Display type: Anton, uppercase, like the UGC headings ---------- */
+.hero-editorial-name,
+.titulo-bienvenida,
+.sistemas-title,
+.projects-showcase-header h2,
+.titulo-tecnologias,
+.experience-editorial-header h2,
+.audit-header h2,
+.contact-info-card h2,
+.dogco-title,
+.dogco-h2,
+.stat-number {
+  font-family: var(--ugc-display);
+  font-weight: 400;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+}
+
+.sistemas-title {
+  line-height: 0.98;
+  font-size: clamp(2.6rem, 5vw, 4.25rem);
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  color: #ffffff;
+}
+
+.projects-showcase-header h2,
+.titulo-tecnologias,
+.experience-editorial-header h2 {
+  font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+  line-height: 0.98;
+  letter-spacing: 0.01em;
+  color: #ffffff;
+}
+
+.audit-header h2 {
+  font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+  line-height: 0.98;
+}
+
+.contact-info-card h2 {
+  line-height: 0.95;
+}
+
+.titulo-bienvenida {
+  color: var(--ugc-butter);
+  line-height: 0.98;
+}
+
+/* ---------- Top bar: translucent periwinkle, like the UGC nav ---------- */
+.top-fixed-nav {
+  background: rgba(169, 196, 227, 0.82);
+  border-bottom: 1px solid rgba(34, 57, 90, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.brand-name {
+  font-family: var(--ugc-display);
+  font-weight: 400;
+  font-size: 1.4rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--ugc-ink);
+}
+
+@media (max-width: 520px) {
+  .brand-name {
+    font-size: 1.05rem;
+  }
+
+  .nav-brand {
+    margin-right: 0.6rem;
+  }
+}
+
+.nav-item-link {
+  color: var(--ugc-ink);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.nav-item-link:hover {
+  color: var(--ugc-ink-soft);
+}
+
+.btn-lang-toggle {
+  font-family: var(--ugc-mono);
+  font-weight: 500;
+  font-size: 0.8rem;
+  background: transparent;
+  border: 1px solid rgba(34, 57, 90, 0.3);
+  color: var(--ugc-ink);
+}
+
+.btn-lang-toggle:hover {
+  background: rgba(255, 255, 255, 0.45);
+  border-color: var(--ugc-ink);
+  color: var(--ugc-ink);
+}
+
+.btn-nav-cv {
+  background: var(--ugc-ink);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: none;
+}
+
+.btn-nav-cv:hover {
+  background: var(--ugc-ink);
+  color: #ffffff;
+  box-shadow: 0 10px 26px rgba(34, 57, 90, 0.28);
+}
+
+.mobile-hamburger-btn {
+  color: var(--ugc-ink);
+}
+
+.mobile-menu-dropdown {
+  background: rgba(169, 196, 227, 0.97);
+  border-bottom: 1px solid rgba(34, 57, 90, 0.12);
+  box-shadow: 0 20px 40px rgba(15, 36, 67, 0.25);
+}
+
+.mobile-nav-link {
+  color: var(--ugc-ink);
+}
+
+.btn-mobile-cv {
+  background: var(--ugc-ink);
+  color: #ffffff;
+  border-radius: 999px;
+}
+
+/* ---------- Floating social rail: frosted chip that reads on light and navy ---------- */
+.redes-sociales a {
+  color: var(--ugc-ink);
+  background: rgba(255, 255, 255, 0.78) !important;
+  border: 1px solid rgba(34, 57, 90, 0.2);
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.redes-sociales a:hover {
+  color: var(--ugc-butter);
+  background: var(--ugc-navy) !important;
+  border-color: var(--ugc-navy);
+}
+
+/* ---------- Hero: periwinkle with butter glow and grain, like the UGC hero ---------- */
+.hero-section {
+  background:
+    radial-gradient(42% 55% at 74% 46%, rgba(244, 223, 142, 0.55) 0%, rgba(244, 223, 142, 0) 70%),
+    var(--ugc-grain),
+    var(--ugc-blue);
+}
+
+.hero-section .waves {
+  background: transparent !important;
+}
+
+.editorial-hero-container {
+  color: var(--ugc-ink);
+}
+
+.hero-bg-watermark {
+  font-family: var(--ugc-display);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  color: rgba(255, 255, 255, 0.16);
+  -webkit-text-stroke: 1px rgba(34, 57, 90, 0.16);
+}
+
+.hero-script-greeting {
+  font-family: var(--ugc-script);
+  font-style: normal;
+  font-weight: 400;
+  font-size: clamp(3rem, 4.6vw, 4rem);
+  line-height: 0.8;
+  color: var(--ugc-ink);
+  margin-bottom: 0.5rem;
+}
+
+.hero-editorial-name {
+  font-size: clamp(3.2rem, 7vw, 5.75rem);
+  line-height: 0.98;
+  color: var(--ugc-butter);
+  text-shadow: var(--ugc-headline-shadow);
+  margin-bottom: 1.1rem;
+}
+
+.hero-editorial-role {
+  font-family: var(--ugc-sans);
+  font-weight: 800;
+  font-size: clamp(0.95rem, 1.8vw, 1.15rem);
+  letter-spacing: 0.08em;
+  color: var(--ugc-ink);
+}
+
+.hero-editorial-desc {
+  color: var(--ugc-ink);
+  font-weight: 500;
+}
+
+.hero-location-badge {
+  color: var(--ugc-ink-soft);
+  font-family: var(--ugc-mono);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+}
+
+.hero-location-badge svg {
+  color: var(--ugc-ink);
+}
+
+.btn-editorial-primary {
+  background: var(--ugc-ink);
+  color: #ffffff;
+  border-radius: 999px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  box-shadow: 0 10px 26px rgba(34, 57, 90, 0.28);
+}
+
+.btn-editorial-primary:hover {
+  background: var(--ugc-ink);
+  color: var(--ugc-butter);
+}
+
+.btn-editorial-secondary {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(34, 57, 90, 0.14);
+  color: var(--ugc-ink);
+  border-radius: 999px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.btn-editorial-secondary:hover {
+  background: #ffffff;
+  border-color: var(--ugc-ink);
+  color: var(--ugc-ink);
+}
+
+.hero-right-stats {
+  border-left-color: rgba(34, 57, 90, 0.18);
+}
+
+.stat-number {
+  color: var(--ugc-ink);
+  font-size: clamp(3rem, 4.8vw, 4rem);
+  line-height: 0.95;
+}
+
+.stat-label {
+  color: var(--ugc-ink-soft);
+}
+
+.stat-divider {
+  background: rgba(34, 57, 90, 0.14);
+}
+
+@media (max-width: 900px) {
+  .hero-right-stats {
+    border-top-color: rgba(34, 57, 90, 0.18);
+  }
+}
+
+/* On phones the hero content is taller than one screen: let it grow instead
+   of centering it in a fixed 100svh box that clipped the greeting under the bar. */
+@media (max-width: 768px) {
+  .hero-section {
+    height: auto;
+  }
+
+  .hero-section .scroll-float {
+    height: auto;
+    align-items: flex-start;
+  }
+}
+
+/* ---------- Navy sections: blueprint grid like the UGC "why me" band ---------- */
+.cajaFocus,
+.experience-showcase {
+  background: var(--ugc-blueprint), var(--ugc-navy);
+}
+
+/* ---------- Projects: butter accents on navy, like the UGC numbered points ---------- */
+.project-index,
+.projects-showcase-header span,
+.view-all-label {
+  color: var(--ugc-butter);
+}
+
+.project-index {
+  font-family: var(--ugc-display);
+  font-weight: 400;
+}
+
+.project-card-btn {
+  color: var(--ugc-butter) !important;
+}
+
+.project-glass-card:hover .project-image-frame {
+  border-color: var(--ugc-butter);
+}
+
+.project-status-badge {
+  background: var(--ugc-butter);
+  color: var(--ugc-navy);
+}
+
+/* ---------- Contact: periwinkle band with butter glow, like the UGC contact ---------- */
+.contact-section {
+  padding: 100px clamp(2rem, 7vw, 6.5rem);
+  background:
+    radial-gradient(45% 60% at 50% 0%, rgba(244, 223, 142, 0.5) 0%, rgba(244, 223, 142, 0) 70%),
+    var(--ugc-grain),
+    var(--ugc-blue);
+  color: var(--ugc-ink);
+  border-top: 0;
+}
+
+.contact-eyebrow,
+.contact-eyebrow svg {
+  color: var(--ugc-ink);
+}
+
+.contact-info-card h2 {
+  color: var(--ugc-butter);
+  text-shadow: var(--ugc-headline-shadow);
+}
+
+.contact-info-card p {
+  color: var(--ugc-ink);
+}
+
+.contact-mini-note {
+  background: #ffffff !important;
+  border: 1px solid var(--ugc-line);
+  border-radius: 18px;
+}
+
+.contact-mini-note svg {
+  color: var(--ugc-ink);
+}
+
+.contact-mini-note span,
+.contact-mini-note p {
+  color: var(--ugc-ink);
+}
+
+.contacto-formulario label > span,
+.contacto-formulario label > span svg {
+  color: var(--ugc-ink);
+}
+
+.contacto-formulario input,
+.contacto-formulario textarea {
+  background: rgba(255, 255, 255, 0.72) !important;
+  border: 1px solid rgba(34, 57, 90, 0.18);
+  border-radius: 14px;
+  color: var(--ugc-ink);
+}
+
+.contacto-formulario input::placeholder,
+.contacto-formulario textarea::placeholder {
+  color: var(--ugc-ink-soft);
+  opacity: 0.75;
+}
+
+.contacto-formulario input:focus,
+.contacto-formulario textarea:focus {
+  border-color: var(--ugc-ink);
+  background: #ffffff !important;
+}
+
+.btn-futurista {
+  background: var(--ugc-ink);
+  color: #ffffff;
+  border-radius: 999px;
+  font-weight: 800;
+  box-shadow: 0 10px 26px rgba(34, 57, 90, 0.28);
+}
+
+.btn-futurista:hover:not(:disabled) {
+  background: var(--ugc-ink);
+  color: var(--ugc-butter);
+}
+
+.contact-section .mensaje-exito,
+.contact-section .mensaje-exito * {
+  color: var(--ugc-ink);
+}

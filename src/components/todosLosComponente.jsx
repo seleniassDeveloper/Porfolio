@@ -18,8 +18,8 @@ export const TodosLosComponentes = ({ t, YosiendoFeliz }) => {
     <>
       <section className="hero-section" id="hero">
         <Waves
-          lineColor="rgba(245, 169, 199, 0.35)"
-          backgroundColor="#0A080D"
+          lineColor="rgba(34, 57, 90, 0.22)"
+          backgroundColor="transparent"
           waveAmpX={28}
           waveAmpY={14}
           xGap={12}
@@ -35,7 +35,7 @@ export const TodosLosComponentes = ({ t, YosiendoFeliz }) => {
         <div className="columna-derecha scroll-transition">
           <div className="fondo-particulas">
             <Particles
-              particleColors={["#F5A9C7", "#C4A7F0"]}
+              particleColors={["#A9C4E3", "#F4DF8E"]}
               particleCount={150}
               particleSpread={10}
               speed={0.1}

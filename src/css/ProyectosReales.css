@@ -5,10 +5,10 @@
 .projects-showcase-section {
   position: relative;
   padding: 100px 2rem;
-  background: #08070A;
+  background: #0f2443;
   color: #FFFFFF;
   font-family: "Manrope", system-ui, sans-serif;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-top: 1px solid rgba(169, 196, 227, 0.216);
 }
 
 .projects-bg-grid {
@@ -27,7 +27,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(169, 196, 227, 0.216);
   padding-bottom: 1.2rem;
   margin-bottom: 3.5rem;
 }
@@ -46,7 +46,7 @@
   font-size: 0.85rem;
   font-weight: 800;
   letter-spacing: 0.1em;
-  color: #FFC300;
+  color: #a9c4e3;
   text-transform: uppercase;
 }
 
@@ -78,7 +78,7 @@
   width: 100%;
   aspect-ratio: 16 / 10;
   background: transparent !important;
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(169, 196, 227, 0.27);
   overflow: hidden;
   display: flex;
   align-items: center;
@@ -89,7 +89,7 @@
 }
 
 .project-glass-card:hover .project-image-frame {
-  border-color: #FFC300;
+  border-color: #a9c4e3;
 }
 
 .project-image-frame img {
@@ -110,8 +110,8 @@
   top: 10px;
   right: 10px;
   padding: 0.25rem 0.6rem;
-  background: #FFC300;
-  color: #070707;
+  background: #a9c4e3;
+  color: #0b1c36;
   font-size: 0.68rem;
   font-weight: 900;
   letter-spacing: 0.08em;
@@ -129,7 +129,7 @@
 .project-index {
   font-size: 1.6rem;
   font-weight: 950;
-  color: #FFC300;
+  color: #a9c4e3;
   line-height: 1;
   background: transparent !important;
   border: none !important;
@@ -153,7 +153,7 @@
 
 .project-card-content p {
   font-size: 0.85rem;
-  color: #A1A1AA;
+  color: #a9c4e3;
   margin: 0;
   line-height: 1.4;
   text-transform: uppercase;
@@ -168,7 +168,7 @@
   background: transparent !important;
   border: none !important;
   padding: 0 !important;
-  color: #FFC300 !important;
+  color: #a9c4e3 !important;
   font-size: 0.85rem;
   font-weight: 900;
   letter-spacing: 0.08em;
