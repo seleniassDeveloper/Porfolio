@@ -35,7 +35,7 @@ export const RedesSociales = () => {
       label: "Email",
     },
     {
-      href: "https://wa.me/5491136450378",
+      href: "https://wa.me/16264136064",
       icon: <FaWhatsapp />,
       label: "WhatsApp",
     },
